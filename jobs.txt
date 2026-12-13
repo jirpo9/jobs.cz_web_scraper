@@ -1581498,3 +1581498,1127 @@ Telefon: 597 441 202
 
 📞 Telefon: Telefon nenalezen
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Python Developer – AI & Data (OSTRAVA)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: SLUNO a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Baví tě Python, práce s daty a láká tě využití umělé inteligence v praxi?
+  Chceš se podílet na vývoji produktu, který pomáhá zákazníkům předvídat budoucí
+  vývoj a dělat lepší rozhodnutí na základě dat?Ve Slunu hledáme posilu do
+  ostravského týmu, který vyvíjí nové produktové řešení v oblasti prediktivní
+  analytiky s využitím umělé inteligence. Hledáme někoho, kdo má zkušenosti
+  s programováním, rozumí databázím a dokáže samostatně hledat řešení
+  technických výzev.Co tě u nás čeká?Vývoj nového produktu zaměřeného na
+  predikce pomocí umělé inteligence.Vývoj aplikací v Pythonu se zaměřením na
+  zpracování a práci s daty.Práce s databázemi, SQL a PL/SQL.Tvorba databázových
+  objektů, optimalizace SQL dotazů a práce s daty.Spolupráce s ostatními členy
+  vývojového týmu.Aktivní zapojení do hledání a návrhu technických řešení.Co od
+  tebe očekáváme?Praktické zkušenosti s vývojem aplikací v Pythonu.Znalost SQL
+  nebo PL/SQL.Zkušenosti s relačními databázemi – tvorba SQL dotazů, tabulek,
+  pohledů (views), indexů a optimalizace dotazů.Analytické a logické
+  myšlení.Samostatnost a schopnost aktivně hledat řešení.Komunikativnost
+  a ochotu sdílet své znalosti, nápady a zkušenosti s ostatními členy týmu.Co
+  bude výhodou?Znalost Oracle APEX – pokud ho neznáš, naučíme tě
+  ho.Komunikativní znalost angličtiny alespoň na úrovni B1.Zkušenosti s vývojem
+  datově orientovaných aplikací.Zkušenosti nebo zájem o oblast umělé inteligence
+  a prediktivní analytiky.Proč se k nám přidat?Budeš se podílet na vývoji nového
+  produktu, který využívá umělou inteligenci v praxi.Dostaneš prostor přicházet
+  s vlastními nápady a ovlivňovat technická řešení.Propojíš své znalosti
+  programování a databází s moderními technologiemi.Budeš mít možnost odborně se
+  rozvíjet v oblasti AI, práce s daty a vývoje aplikací.Hledáme někoho, kdo
+  nechce jen plnit zadání, ale také přemýšlet nad tím, co vyvíjí, diskutovat
+  o možnostech a hledat nejlepší cestu k výsledku.Zaujalo tě to? Pošli nám svůj
+  životopis a pojďme se potkat.
+
+👤 Kontakt: Kateřina Štefková
+
+📞 Telefon: 732 182 871
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Machine Learning Researcher – Advertising Systems
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Seznam.cz, a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Baví vás strojové učení, práce s daty a hledání řešení komplexních problémů?
+  Chtěli byste se podílet na vývoji reklamních systémů, které denně využívají
+  miliony lidí? Do našeho týmu hledáme výzkumníka strojového učení, který se
+  zapojí do výzkumu, vývoje a rozvoje ML modelů pro reklamní systém Seznamu.
+  Čekají vás zajímavé technické výzvy, práce s rozsáhlými daty a možnost
+  ovlivnit podobu reklamních služeb, které mají přímý dopad na naše uživatele
+  i inzerenty.Co budete dělatNavrhovat, vyvíjet a ladit modely strojového učení
+  a optimalizační algoritmy, které pomáhají vybírat nejrelevantnější online
+  reklamu pro uživatele služeb Seznam.cz.Podílet se na optimalizaci systému
+  online reklamních aukcí.Pracovat s velkými objemy dat získávanými z provozu
+  služeb Seznam.cz, analyzovat je a hledat v nich nové poznatky o uživatelích,
+  inzerentech, trhu i společnosti.Zkoumat nové přístupy a sledovat aktuální
+  trendy a nejnovější technologie v oblasti strojového učení.Převádět nové
+  výzkumné poznatky do praxe a podílet se na jejich nasazování do produkčního
+  prostředí.Realizovat a testovat vlastní nápady a hledat nové způsoby, jak
+  zlepšovat kvalitu našich reklamních služeb.Spolupracovat s dalšími výzkumníky,
+  vývojáři a produktovými manažery.Při práci využijete například Python, NumPy,
+  Pandas, Scikit-learn, PyTorch, Jupyter, Spark, LMs/LLMs, GitLab, Docker,
+  MLflow, SQL a S3.Co budete potřebovatPraktické zkušenosti se strojovým učením,
+  datovou analýzou a statistikou.Pokročilé zkušenosti s programováním v Pythonu
+  a schopnost efektivně využívat jeho knihovny pro práci s daty a vývoj ML
+  modelů.Vysokoškolské vzdělání v IT nebo příbuzném technickém oboru, ideálně se
+  zaměřením na Data Science, strojové učení nebo statistiku.Schopnost samostatné
+  výzkumné práce, od studia odborných článků a formulace výzkumných problémů až
+  po návrh modelů a implementaci prototypů.Zájem o řešení komplexních
+  technických problémů a motivaci hledat nová a inovativní řešení.Schopnost
+  efektivně spolupracovat v širším týmu a komunikovat svá řešení
+  ostatním.Výborné komunikační dovednosti v českém i anglickém jazyce. Dokážete
+  srozumitelně vysvětlit podstatu problému, prezentovat své závěry a obhájit
+  navržené řešení.Chuť průběžně se vzdělávat, sledovat nové trendy a posouvat
+  své odborné znalosti.Těšit se můžete naPráci na unikátních a technologicky
+  náročných projektech v oblasti strojového učení a umělé inteligence, jejichž
+  výsledky mají přímý dopad na služby Seznamu využívané miliony
+  uživatelů.Možnost podílet se na výzkumu, vývoji a nasazování pokročilých ML
+  modelů a optimalizačních algoritmů do reálného provozu.Práci s velkými objemy
+  reálných dat a moderními technologiemi, jako jsou Python, PyTorch, Spark, LLMs
+  nebo MLflow.Prostor pro vlastní nápady, experimentování a hledání inovativních
+  řešení komplexních problémů.Spolupráci se zkušenými odborníky v silném
+  výzkumném týmu, kde můžete sdílet své znalosti a dále rozvíjet své odborné
+  kompetence.Příležitost sledovat nejnovější trendy v oblasti AI a strojového
+  učení, účastnit se mezinárodních konferencí, publikovat odborné články
+  a prezentovat výsledky vlastní práce.Přátelské a inspirativní pracovní
+  prostředí, které podporuje samostatnost, kreativitu i týmovou spolupráci.Jak
+  probíhá výběrkoTelefonický prescreening – nejprve si krátce zavoláme, abychom
+  se vzájemně poznali a sladili očekávání ohledně pozice.První kolo – online
+  rozhovor – čeká vás přibližně 30minutový rozhovor přes Zoom, během kterého si
+  blíže představíme pozici a vaše dosavadní zkušenosti.Domácí úkol – v dalším
+  kroku vám zašleme zadání k vypracování doma, díky kterému lépe poznáme vaše
+  odborné znalosti a přístup k řešení problémů.Závěrečné kolo – poslední setkání
+  proběhne osobně nebo přes Zoom. Prostor bude probrat další odborné otázky,
+  vaše řešení úkolu i vzájemná očekávání.
+
+👤 Kontakt: Tomáš Baranec
+
+📞 Telefon: +421 947 912 570
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Full-stack Developer | vývoj webových aplikací – zaměřením na UX (vhodné i pro absolventy)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: 24U s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Baví tě vytvářet aplikace, které nejsou jen technicky dobře navržené, ale lidé
+  je také rádi používají? Přemýšlíš nad tím, jak uživatelé pracují, jak jim
+  zjednodušit každodenní činnosti a jak navrhnout přehledné obrazovky i celé
+  pracovní procesy?Právě takového kolegu hledáme.Pracujeme v menším týmu, kde
+  každý může ovlivnit výsledné řešení a jeho práce je opravdu vidět. Vyvíjíme
+  řešení pro zákazníky z Česka i ze zahraničí napříč různými obory. Díky tomu je
+  každý projekt jiný a stereotyp u nás nečekej.Nevyvíjíme jen webové aplikace.
+  Naše řešení propojují software s hardwarem, mobilními zařízeními i online
+  službami. Velkou část práce tvoří návrh jednoduchého, intuitivního prostředí,
+  ve kterém se uživatel rychle zorientuje a bude s ním rád pracovat.Pracujeme
+  s webovými technologiemi, databázemi i platformou FileMaker. Pokud ji zatím
+  neznáš, nevadí - mnoho našich kolegů přišlo z webového vývoje a FileMaker se
+  u nás naučili.Full-stack Developer | vývoj webových aplikací se zaměřením na
+  UX (vhodné i pro absolventy se zkušeností)Název organizace:24U s.r.o. -
+  www.24uSoftware.comPracoviště:Praha 4 - MichleNástup:dle dohodyNáplň
+  práce:Návrh uživatelských obrazovek a pracovních postupů aplikací.Vývoj
+  webových aplikací a řešení pro automatizaci firemních procesů.Návrh databází,
+  aplikační logiky i uživatelského rozhraní.Vyvíjíme řešení především pro malé
+  a střední firmy, kterým pomáháme automatizovat a zjednodušovat každodenní
+  práci.Hledání způsobů, jak aplikace zjednodušit, zpřehlednit a zpříjemnit
+  jejich používání.Integrace webových služeb, mobilních zařízení a hardware do
+  výsledných řešení.Práce s technologiemi jako FileMaker, PHP, Python,
+  JavaScript, HTML/CSS, SQL, Docker, REST API a dalšími podle konkrétního
+  projektu.Postupně také možnost komunikace se zákazníky a podílet se na návrhu
+  nových řešení.Nabízíme:Zajímavou a tvůrčí práci na rozmanitých
+  projektech.Práci na plný úvazek (po - pá).Dlouhodobou spolupráci
+  v zaměstnaneckém poměru.Zázemí stabilní společnosti s možností dalšího
+  rozvoje.Práci na projektech českých i zahraničních zákazníků.Práci s moderními
+  technologiemi, mobilními zařízeními a hardwarem.Benefity:Služební
+  MacBook.Možnost občasné práce z domova.Vzdělávací kurzy a školení.Příspěvek na
+  vzdělání.Příspěvek na sport, kulturu a volný čas.Příspěvek na
+  stravování.Možnost napracovat si hodiny.Firemní akce.Sleva na prodávané
+  výrobky a služby.Požadujeme:Praktickou zkušenost s vývojem webových aplikací
+  nebo informačních systémů.Zkušenost alespoň s některými technologiemi, které
+  používáme (např. PHP, JavaScript, Python, HTML/CSS, SQL, Docker nebo
+  FileMaker).Cit pro návrh přehledných uživatelských rozhraní a jednoduchých
+  pracovních postupů.Schopnost přemýšlet nad aplikací očima uživatele
+  a navrhovat řešení, která lidem usnadní práci.Pokročilou znalost angličtiny
+  (většina technické dokumentace je v angličtině).Analytické a logické
+  myšlení.Aktivní přístup, snahu komunikovat a spolupracovat v týmu.Ochotu učit
+  se nové technologie a dále se rozvíjet.Čím na nás uděláš dojem?Výhodou jsou
+  praktické zkušenosti s některou z těchto oblastí:návrh UX nebo UI,tvorba
+  wireframů nebo prototypů,REST API a integrace webových služeb,Git nebo jiný
+  systém pro správu verzí,Oceníme také, pokud při vývoji aktivně využíváš
+  moderní AI nástroje.Samotný rekvalifikační kurz bez vlastních projektů nebo
+  praxe obvykle nestačí. Mnohem více nás zajímá, co jsi skutečně vytvořil a jak
+  přemýšlíš nad návrhem aplikací.Máš zájem?Pokud tě naše práce zaujala, pošli
+  nám svůjživotopis a krátký průvodní dopis. Budeme rádi, když připojíš také
+  odkaz na projekt, na který jsi pyšný - ať už školní, vlastní nebo
+  komerční.Více o nás a našich projektech najdeš na www.24usoftware.com.Těšíme
+  se na setkání!Ondřej Chaloupka24U s.r.o.Telefon : +420 224 910 892
+
+👤 Kontakt: Ondřej Chaloupka
+
+📞 Telefon: 224 910 892
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Senior DevOps Engineer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Deutsche Telekom Services Europe Czech Republic s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    As a Senior DevOps Engineer, you will work as part of a dedicated DevOps team
+  designing, maintaining, and enhancing cloud-native infrastructure that
+  supports data science workloads. You’ll collaborate with multiple development
+  teams with deploying and maintaining time-series forecasting and generative AI
+  applications. The role focuses on building reliable, secure, and observable
+  platform in GCP using Kubernetes, IaC, and automated CI/CD pipelines.Apply and
+  find out more about us and our AIS department!Which challenges you can
+  expect:Working in a distributed DevOps team across multiple locations using
+  agile practicesSupporting the design and operation of core infrastructure on
+  GCP for data science and Python-based ML/AI workloadsMaintaining and improving
+  Kubernetes environments with Helm and ArgoCDDeveloping and reviewing Terraform
+  modules and cloud configurationsManaging GitLab CI/CD pipelines across
+  applications, infrastructure, and ML projectsImplementing and optimizing
+  autoscaling strategies for workloads and clustersEnsuring robust observability
+  across monitoring, logging, and tracing using Grafana, Prometheus, Loki, and
+  TempoTroubleshooting issues across cloud, container, networking, and
+  application layersEnhancing platform reliability, cost efficiency, and
+  developer experienceEducating developers and data scientists on best practices
+  and relevant parts of the technology stackYour skills:Fluent English; German
+  is a plusMinimum 4 years of professional experience in DevOps or related
+  rolesBachelor’s degree in Computer Science, Information Technology, or
+  a related fieldStrong expertise with at least one major cloud provider (GCP
+  preferred; AWS/Azure acceptable)Extensive experience with Docker, Kubernetes,
+  Helm charts, and container-based production systemsUnderstanding basic
+  security concepts and helping to identify and mitigate common
+  vulnerabilitiesSolid hands-on proficiency with Terraform and GitOps tools such
+  as ArgoCDStrong experience building and maintaining CI/CD pipelines, ideally
+  with GitLab CIProficiency in Unix/Linux administration, shell scripting, and
+  practical networking fundamentalsExperience with monitoring and observability
+  solutions (Grafana stack; ELK also relevant)Familiarity with autoscaling
+  concepts (HPA/VPA, cluster autoscaler)Experience with relational and document
+  databases, such as PostgreSQL and MongoDB, is a plusExperience with
+  OpenTelemetry instrumentation is a plusWhat will you gain:We want you to know
+  that we value our employees and want to provide you with more than just a job.
+  As a valued member of our team, you will receive a range of benefits that
+  include:An annual financial bonusAn extra week of holiday (25 days/year), Up
+  to 5 My days, and 1 day off for volunteeringAdditional paid time offs for
+  married couples/registered partnerships, parents on the first day of school,
+  extended paternity leave, and time-offs for foreigners dealing with state
+  office mattersFlexible working hours and the possibility to work
+  remotelyPension plan contributionFree refreshments (water, coffee, tea, milk,
+  and fruits available in the office)Company SharesAlza DiscountsCompany mobile
+  phone and laptopMeal vouchers in the amount of 160 CZK per working
+  dayA variety of Benefits (Cafeteria Plan, Multisport Card, Makro Card)A family
+  program with T-Mobile (discounts for employee’s family members and
+  friends)Training and qualification opportunities (access to the internal
+  learning HUB)Personal development opportunities (career path, job rotation,
+  Bring your own Project)Involvement in various activities supporting charity
+  organizations (Flea markets, volunteering days, food collections)A relocation
+  package for candidates coming from abroadOpportunities for relaxation and
+  wellness activities (massage chair, PlayStation 5, etc.)Fun team events such
+  as brunches, Health Day, and summer and holiday parties!At our company, we
+  believe in creating a positive work environment that values our employees'
+  well-being and development. If you are excited about this opportunity and want
+  to be part of a dynamic team that cares about its employees, send us your CV
+  in English and join us today!As a part of Deutsche Telekom Group, we ensure
+  not only work-life balance and international career opportunities but also
+  personal development opportunities. We support all individuals in their
+  performance, development, and growth. We offer a variety of trainings,
+  qualifications, and e-learning activities to actively support the rising of
+  common expertise.At Deutsche Telekom Services Europe Czech Republic, we are
+  proud to be an equal opportunity workplace and employer. We review
+  applications for employment without regard to their race, color, religion,
+  sex, sexual orientation, gender identity, national origin, ancestry,
+  citizenship, age, uniformed services, genetic information, physical or mental
+  disability, medical condition, marital status, or any other basis prohibited
+  by law. We welcome applicants from all backgrounds and strive to create
+  a workplace that is supportive, empowering, and inclusive.
+
+👤 Kontakt: Kateřina Fraňková
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 LPP hledá SW Vývojáře - Praha nebo Pardubice
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: LPP s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Do našítechnologické společnosti LPPhledáme podobné nadšence jako jsme my.
+  Jsme dynamická a turbulentní firma se zajímavými projekty, u nás Vám rozhodně
+  nedáme prostor se nudit. Pokud máte rádi výzvy a jste technologický nadšenec,
+  je tohle pozice pro Vás.Co vás čekávývoj softwarových řešení (webových,
+  desktopových, mobilních nebo serverových aplikací) v příslušných
+  programovacích jazycích (např. Java, C#, Python, Bash, JavaScript
+  apod.)spolupráce na návrhu architektury, technické dokumentaci a analýze
+  požadavkůúdržba a rozvoj stávajících systémůtestování vyvíjeného kódu (unit
+  testing, integrace, debugging)spolupráce s QA, DevOps, projektovým
+  managementem a dalšími týmydodržování vývojových standardů a metodik
+  (např. Agile/Scrum, DevOps, CI/CD)účast na týmových poradách a code
+  reviews.Hledáme člověka, který má:dobrou znalost programovacích jazyků
+  (např. Java, C++, .NET, Python, Bash, JavaScript)znalost verzovacích systémů
+  (např. Git)orientaci v principu objektově orientovaného programování
+  (OOP)zkušenost s vývojovým prostředím a nástroji (např. Visual Studio,
+  IntelliJ, Eclipse, VS Code)základní znalost správy Linuxových systémůznalost
+  práce s databázemi (SQL, NoSQL výhodou)schopnost samostatné i týmové
+  prácezákladní znalosti bezpečnostních a optimalizačních principů ve
+  vývojiznalost anglického jazyka (nutná je alespoň technická angličtina –
+  schopnost číst dokumentaci).Co vám můžeme nabídnout:stabilní zázemí české
+  firmy v perspektivním oboruhlavní pracovní poměr s místem výkonu práce Praha
+  nebo Pardubicezajímavé projekty v oblasti leteckého, obranného
+  a strojírenského průmysluzodpovědnou práci a dobré finanční
+  ohodnocení.přátelský kolektiv s nadšením pro kvalitně odvedenou práciBenefity:
+  Dovolená 5 týdnů + 3 dny sick day, stravenkový paušál, pružná pracovní doba,
+  příspěvek na penzijní připojištění.
+
+👤 Kontakt: Naděžda Urbanová
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Vývojář/ka AI nástrojů v stavebnictví
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Stráský, Hustý a partneři s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Jsme nezávislá inženýrská kancelář zaměřená na navrhování mostů a speciálních
+  konstrukcí inženýrských staveb. Hledáme nového kolegu či kolegyni do naší
+  projekční kanceláře v Brně, který/á bude ve spolupráci s projektanty
+  a obchodním oddělením vyvíjet konkrétní nástroje pro digitalizaci naší práce.
+  Pozice je vhodná i pro studenty vyšších ročníků, nebo čerstvé absolventy
+  technických oborů VŠ, kteří mají zájem profesně růst společně s námi.Co budete
+  dělat:Vyvíjet asistenty nad firemními dokumenty a znalostmi.Automatizovat
+  opakovanou práci ve výpočetním a BIM softwaru.Zrychlovat přípravu podkladů pro
+  nabídky a veřejné zakázky.Sbírat požadavky přímo od projektantů a učit je
+  nástroje používat.Co od vás čekáme:Python a práci s API a daty.Praktickou
+  zkušenost s jazykovými modely přes API, ne jen chat.Schopnost poznat, kdy se
+  AI mýlí, a ohlídat důvěrnost dat.Češtinu a technickou angličtinu.Velkou
+  výhodou je:Stavební vzdělání nebo zájem o konstrukce a statiku.C#/.NET,
+  parametrické modelování, zkušenost s Claude Code, ChatGPT Codex, RAG nebo
+  agenty.Co nabízíme:Přímý kontakt s projektanty a vedením.Práce na reálných
+  zakázkách: Zapojení do projektů mostů pro klíčové investory jak v ČR, tak
+  v zahraničí (máme pobočku v USA a Švédsku).Možnost profesního růstu: Po
+  ukončení studia přechod na hlavní pracovní poměr.Hybdridně-flexibilní pracovní
+  doba.Firemní benefity, které reflektují práci projektantů.Mzda: Vaši odměnu
+  nastavíme podle zkušeností a rozsahu spolupráce. Jsme otevřeni plnému
+  i zkrácenému úvazku.Zázemí stálé, prosperující společnosti, kde jme přátelští
+  a vážíme si profesionality, pracovitosti a odbornosti.Pozice je vhodná i pro
+  absolventy. Místo motivačního dopisu nám pošlete CV a odkaz na projekt, na
+  který jste hrdí.
+
+👤 Kontakt: Kristína Ing. Hrdová
+
+📞 Telefon: +420 734 787 258
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Tester Termovizních Systémů - medior/senior
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Workswell s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Tester/ka Termovizních systémů – senior/juniorWorkswell hledá posily do
+  testovacího týmu v PrazeNáš nový kolega nebo kolegyně by měl/a být schopen/a
+  zpočátku provádět testy podle připravených scénářů a zaznamenat nalezené
+  anomálie. Brzy by měl/a zvládat navrhovat a připravovat potřebné testy podle
+  popisu či charakteru aplikace a postupem času také naplánovat a organizovat
+  testování v rámci probíhajících projektů.Co děláme?Testujeme opravy chyb, nové
+  funkcionality, implementace nových termovizních produktů či změn i nově
+  zaváděný software. Pokrýváme testy od začátku do konce, tedy připravujeme
+  strategie a plány pro testování, odhady, navrhujeme potřebné typy testů,
+  připravujeme data, nástroje. Testujeme manuálně i automatizovaně. Pracujeme
+  s uživatelským i datovým rozhraním aplikací. Nacházíme chyby, které je lepší
+  najít při testu, než řešit u zákazníků.Poznáte používané produkty společnosti
+  Workswell, které budete testovat a také nástroje, které budete v rámci testů
+  používat. Očekáváme, že se brzy stanete specialistou v oblasti softwarového
+  testování, který bude zvládat testy plánovat, připravovat i vykonávat. Obecně
+  se budete moci věnovat analýze use cases, formulace problému, následně návrh
+  a realizace testovacích scénářů.Budete se podílet na automatických,
+  integračních testech, včetně zátěžových a výkonnostních testů a samozřejmě
+  reportování výsledků testů v rámci softwarového týmu.Juniorní kandidáti se
+  budou s prací seznamovat od základů. Seniorní kandidáti dostanou rychleji
+  příležitost k tvorbě testovacích strategií, automatizaci, realizaci případných
+  vylepšení, které znají ze své stávající praxe apod.Dostanete podporu kolegů
+  i možnost dalšího profesního rozvoje. Čeká Vás různorodá práce a zajímavá
+  práce, která není nuda.mediorní kandidáti:Máte alespoň pár let zkušenosti
+  s testováním aplikací nebo se o tuto oblast zajímáte. Potřebujeme kolegu/-ni
+  technického typu, kterého/kterou tato práce zajímá a bude bavit.Máte rád/a
+  změny a poznávání nových věcí. Pracujeme v dynamickém prostředí. Hledáme
+  komunikativního a aktivního kolegu, co udrží krok s dobou, je schopen rychle
+  poznávat, dobře si pamatovat a poučit se z chyb.Seniorní kandidáti:Máte
+  praktickou zkušenost na obdobné pozici. Testováním se už nějakou dobu zabýváte
+  profesionálně, případně vyvíjíte a testujete si po sobě své výstupy (či svých
+  kolegů) apod., Víte, jak se testy automatizují, víte, jak vzniká software a co
+  bývá „na pozadí“. Je dobré vědět, jak automatizovat ovládání GUI a také co je
+  na jeho pozadí. Taky jak si spolu aplikace „povídají“, protože testujeme
+  i systémová rozhraní aplikací. Máte schopnost empatie a vyjednávání. Umíte se
+  dobře vžít jak do role uživatele tak i vývojáře, umíme naslouchat, v klidu
+  a věcně argumentovat, vyjednávat a rozumně se domluvit.-----------------------
+  ------------------------------------------------------------------------------
+  -------------Oceníme především vlastní iniciativu a tvůrčího ducha – zákazníci
+  od nás očekávají inovativní řešení a naším cílem je dodat co nejlepší produkt
+  ve srovnání se světovou konkurencí.Zaujala Vás tato pracovní nabídka?
+  Neváhejte a zašlete nám svůj profesní životopis.Budeme se těšit na vzájemnou
+  spolupráci!
+
+👤 Kontakt: Adam Švestka
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Lead Software Engineer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: MSD IT
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 🚀 AI Specialist pro automatizaci a nové produkty | Vibecoding
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: 21 Consult Group s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Senior AI Engineer – AI Assurance & Controls
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Deutsche Telekom Services Europe Czech Republic s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 AI Developer JUNIOR/MEDIOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: HOPI HOLDING, a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    V HOPI teď vzniká inovační tým - jsme na začátku a ty budeš u toho, jak ho
+  postavíme. Píšeme vlastní aplikace pro logistiku, výrobu a administrativu, od
+  nápadu přes prototyp až po produkci v Azure.Ale nejde jen o kódování aplikací.
+  Stejně cenné je umět vzít moderní nástroj a dostat ho do reálného provozu tam,
+  kde dává smysl.Hledáme někoho, kdo si už něco sám postavil. Zkušenost
+  s enterprise systémy je výhodou, ale není podmínkou.Stačí appka, kterou jsi
+  dotáhl a někdo ji používá.  ⚡🤖  AI DEVELOPER - JUNIOR / MEDIORNebudeš psát
+  specifikace pro externího dodavatele. Budeš stavět.  🛠️🔎  CO BUDEŠ
+  DĚLAT?💻  VÝVOJ INTERNÍCH APLIKACÍ:Webové aplikace od prvního commitu po
+  nasazení - frontend i backendNasazení a provoz v Azure: kontejnery, databáze,
+  přihlašování přes firemní identitu, CI/CDPrototyp za týden, ne za kvartál:
+  pilot → validace → rollout🤖  AI V PRAXIZapojování LLM přímo do aplikací:
+  zpracování dokumentů, extrakce dat, asistenti nad firemními datyAI agenti
+  a chatboti nad interními systémy a znalostní bázíPočítačové vidění v provozu -
+  kontrola kvality, čtení štítků, OCRPráce s AI asistenty při vývoji -
+  očekáváme, že je umíš využít naplno🧰  DALŠÍ NÁSTROJE, KTERÉ DOSTÁVÁME DO
+  PROVOZUWorkflow automatizace (n8n, Power Automate) tam, kde se plná aplikace
+  nevyplatíReporting a dashboardy nad provozními daty (Power BI, vlastní
+  vizualizace)Integrace SAP a dalších systémů přes APIOvěřování nových nástrojů
+  - rychlý test, jasný závěr, nasadit nebo zahodit🧭  OD PROBLÉMU K ŘEŠENÍBavíš
+  se přímo s lidmi z provozu, logistiky nebo financíSám navrhneš, co postavit -
+  nečekáš na zadání na stříbrném podnoseNeseš odpovědnost za to, že výsledek
+  lidé opravdu používají🎯  KOHO HLEDÁME🔨  NĚCO JSI UŽ POSTAVILReálná zkušenost
+  s vývojem aplikací - v práci, ve škole, na volné noze nebo ve vlastním
+  projektuGitHub nebo cokoliv, co můžeš ukázat, je vítanéVhodné i pro absolventy
+  a studenty posledních ročníků⚙️  TECHNICKÝ ZÁKLADSolidní znalost alespoň
+  jednoho jazyka a frameworku; orientace v API, databázích a GituVýhodou
+  TypeScript/React, Python, cloud (ideálně Azure), Docker nebo CI/CDKonkrétní
+  stack tě nediskvalifikuje - když umíš vyvíjet, zbytek se doučíš🧠  OTEVŘENÁ
+  HLAVANové nástroje zkoušíš dřív, než o nich přečteš tři článkyAI bereš jako
+  běžný pracovní nástroj - ani hrozbu, ani zázrakNevadí ti, že zadání někdy
+  vznikne až při rozhovoru ve skladu🏁  SCHOPNOST DOTAHOVAT VĚCIRozdíl mezi
+  „funguje mi to lokálně“ a „běží to v produkci“ bereš jako svoji práciBereš
+  odpovědnost za výsledek🎁  CO NABÍZÍME🏢 Budeš u toho, jak inovační tým
+  postavíme - tvoje stopa bude vidět na tom, jak bude fungovat.🌍 Co postavíš,
+  budou denně používat stovky lidí napříč CZ, SK, HU, PL a RO.📦 Od návrhu po
+  produkci. Žádné ticketové mikroúkoly.🤖 Přístup k moderním AI nástrojům
+  a prostor je používat naplno.📈 Nové technologie, nové domény, prostor posouvat
+  se dál.📚 Vzdělávání a rozvoj - školení, projekty napříč skupinou, možnost
+  růstu směrem k senior/architekt roli nebo leadershipu🏝️5 týdnů
+  dovolené🍔Stravovací paušál🥽Vstupy do Aquapalace Česlice🏋️Multisport
+  kartu📲Výhodné mobilní tarify pro tvé blízké a mnoho dalšího.Zaujalo tě to?💡
+  Stačí kliknout na „ODPOVĚDĚT“ a pošli nám životopis a odkaz na to, co jsi
+  postavil - GitHub, demo, cokoliv, co běží. Stačí pár řádků o sobě.🤝 Další krok
+  už je na nás - ozveme se ti s dalším postupem a domluvíme se na osobním
+  setkání.Těšíme se, že se možná právě s tebou potkáme na společné cestě ! 💚🚛
+
+👤 Kontakt: Ingrid Hlávková, Holding HR Business Partner
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Implementační specialista/specialistka a technická podpora pro ALICE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: MEMOS Software s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Do týmu, který se stará o ALICE by Redque, hledáme kolegu nebo kolegyni na
+  pozici implementační specialista / specialista technické podpory na poloviční
+  úvazek.ALICE je naše AI aplikace pro vytěžování faktur a účtenek, která šetří
+  čas účetním i každému, kdo nechce ručně přepisovat daňové doklady. Díky
+  vlastnímu AI enginu vytěží faktury, účtenky a další dokumenty s přesností až
+  98 %, data následně ověří, archivuje a exportuje do účetního programu.Koho
+  hledáme?Hledáme pečlivého, zodpovědného a komunikativního člověka, který má
+  technické zkušenosti se vzdálenou správou IT a alespoň základní zkušenosti
+  s Pythonem (psaní skriptů, práce s API). Velkou výhodou je znalost účetnictví
+  nebo účetních programů.Co přesně vás čeká?Technická podpora na dálku: vzdáleně
+  řešit technické problémy a požadavky zákazníků ALICE, když něco nefunguje, je
+  potřeba pomoc s nastavením nebo zákazník potřebuje raduSkripty v Pythonu: psát
+  skripty, které zákazníkům zautomatizují práci, například úpravy exportu dat do
+  účetního programu, automatické kontroly vytěžených dokladů nebo hromadné
+  zpracování dokumentůIntegrace: propojovat ALICE s dalšími systémy, které
+  zákazníci používají, například s účetními programyKomunikace se zákazníky:
+  zjistit, co přesně zákazník potřebuje, a následně najít to správné řešeníNa co
+  se můžete těšit?Vedle slušného platového ohodnocení a měsíčních bonusů získáte
+  i další výhody. Děláme smysluplnou práci a zakládáme si na neformální
+  atmosféře bez zbytečné byrokracie. Flexibilní pracovní dobu bereme jako
+  standard. V tuto chvíli nabízíme pozici na poloviční úvazek, pokud ale bude
+  spokojenost na obou stranách, vždy je cesta, jak se domluvit.Své jazykové
+  dovednosti můžete vylepšovat s rodilými mluvčími na firemních lekcích
+  angličtiny a němčiny. Zapomeňte na openspace. Kanceláře jsme si sami navrhli
+  tak, aby se nám v nich dobře pracovalo. Budete mít klid na práci i místo, kde
+  si odpočinout a vyměnit dojmy. 3D tiskárna je neustále ve střehu a bez
+  kvalitní kávy a široké nabídky čajů by to nešlo. K obědu si v blízkém okolí
+  můžete vybrat ze všech koutů světa – od Asie až po klasickou českou kuchyni.
+  Pokud si nosíte obědy v krabičkách, máme u nás zázemí s jídelním koutem.
+  V rámci health day budete mít pravidelný přísun vitamínů formou ovocných
+  svačinek. Rádi si sníte oběd venku nebo se chcete během dne protáhnout? Park
+  Grébovka je pár metrů od naší kanceláře.Pokud chcete dělat pestrou
+  a smysluplnou práci v klidném prostředí a přátelském kolektivu, ozvěte se
+  nám.Těšíme se na vás.
+
+👤 Kontakt: Kristína Petrášová
+
+📞 Telefon: 605 369 220
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Procurement AI Automation Specialist
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: CETIN a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 SW Tester - IP audio
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: 2N TELEKOMUNIKACE a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Popis společnostiVe 2N budujeme budoucnost přístupu do budov a pohybu po nich,
+  pro všechny, ať máš plné tašky nákupu, nebo zdravotní hendikep. Vyvíjíme
+  a vyrábíme interkomy a přístupové systémy, které otevírají dveře od Dubaje po
+  New York. Odlišuje je vysoká spolehlivost a inovace s dopadem na zákazníky. Za
+  našimi produkty stojí špičkoví odborníci a hlavně lidé, kteří tvoří lidskou 2N
+  kulturu.Na trhu jsme přes 30 let, stabilně rosteme a prosperujeme. Patříme do
+  švédské skupiny Axis a sdílíme hodnoty THINK BIG, ACT AS ONE, ALWAYS OPEN.
+  Řadu úkolů proto budeš řešit po svém, protože hodnotíme výsledek. Pracovní
+  a soukromý život umíme sladit a po práci dodržujeme „rádiový klid“.Popis
+  nabídky práceHledáme testera nebo testerku do 15členného týmu IP audia. Ten se
+  stará o kvalitu programů, které řídí naše interkomy a audio systémy. Máš smysl
+  pro detail, baví tě analyzovat a hledat příčiny? Pak se u nás neztratíš.Tvoje
+  práce bude mít přímý dopad na to, jak naše zařízení fungují a jak jsou s nimi
+  zákazníci spokojeni. Budeš testovat nové funkce i celé produkty, a to pro trhy
+  po celém světě.Co u nás budeš dělat:Testovat produkty 2N včetně
+  interoperability s dalšími zařízenímiVytvářet a udržovat testovací
+  scénářePodílet se na audio, video a automatizovaných testechAnalyzovat
+  problémy a s vývojem hledat řešeníPodporovat zákazníky společně s technickou
+  podporouVyužívat AI při návrhu testovacích scénářů, analýze logů a hledání
+  příčin chyb.Co potřebujeme:Praktické zkušenosti s návrhem testů a automatizací
+  testováníPraktickou znalost Pythonu, Wiresharku a logických
+  analyzátorůZákladní znalosti TCP/IP sítí a VoIPSmysl pro detail a chuť
+  pochopit, proč a jak věci fungujíJsi týmový hráč, který rád spolupracuje,
+  dokáže určovat směr v oblasti kvalityBaví tě improvizovat a hledat nová
+  řešeníAngličtinu na komunikativní úrovniKomunikativnost, proaktivitu
+  a zodpovědnostCo se hodí, ale nemusíš to mít:Znalosti bezpečnostního
+  testování.Znalosti zpracování audia nebo videa.Orientaci v nástrojích
+  DevOps.Znalost Gitu a základních postupů při vývoji softwaru.Znalost agilního
+  vývoje a nástrojů Jira a Confluence.Benefity:Work-life balance je pro nás
+  důležitý, čili možnost sladit pracovní a soukromý časPracujeme v kombinaci
+  home office a kanceláře.5 týdnů dovolenéSabbatical: 20 dní placené dovolené
+  navíc za každých 5 odpracovaných letRoční bonus při splnění ambice (až
+  1,8násobek měsíční mzdy)Příspěvek na stravování 120 Kč za odpracovaný den12
+  000 Kč ročně do Benefit Plus (MultiSport, penzijní připojištění, doprava do
+  práce a další, čerpání po zkušební době)Vzdělávací a jazykové kurzyModerní
+  nástroje a podpora při využívání AI, digitalizace a datových analýzFiremní
+  snídaně a ovocné dnyPravidelné firemní akce: sportovní turnaje, teambuildingy,
+  grilování po práci, vánoční věnceSlevy u partnerů a zvýhodněné ceny na naše
+  produktySeznamte se se 2NJaké jsou následující kroky po odeslání životopisu na
+  danou pozici? Výběrový proces jsme
+  popsali zde:https://careers.smartrecruiters.com/2NTELEKOMUNIKACEAs/cz-
+  vyberovy-proces.Zajímá Vás naše firemní kultura? Podívej se na náš
+  portál COCUMA:https://www.cocuma.cz/company/2n/Bližší informace o našich
+  produktech naleznete na našich webových stránkách:https://www.2n.com/cs-
+  CZ/Ráda ti o roli řeknu víc, ozvi se a probereme detaily.Nenašli jste žádnou
+  volnou pozici? Obraťte se na nás pomocí kontaktního formuláře.
+
+👤 Kontakt: Lada Pasek
+
+📞 Telefon: +420 608 223 089
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Delivery Konzultant, AI aplikace
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Bénéficielle, s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Co vás čekáHledáme šikovného AI engineera, který se nebojí komunikace se
+  zákazníky.Vaším úkolem bude práce na projektech zaměřených na NLP a Machine
+  learning.Pokud máte zkušenosti s Java a oblastí AI či Machine learning,
+  a dokážete jednoduše vysvětlit složité technické koncepty, jste ideálním
+  kandidátem.Pozice je vhodná i pro čerstvé absolventy nebo jednotlivce
+  s krátkodobou odbornou praxí.Náplň práce:Komunikace se zákazníkyZpracování
+  komunikace velkých B2C firemNavrhování AI řešeníTrénování AI modelůJaké
+  znalosti a dovednosti byste měli mítNehledáme vědce, ale prakticky zaměřené
+  člověka, který se zaměřuje ne benefit pro zákazníka a dokáže navrhnout
+  efektivní AI řešení.Popis:- VŠ vzdělání se zaměřením na IT- Silné analytické
+  schopnosti- Zájem nebo alespoň nějaké minimální zkušenosti s AI- Středně
+  pokročilá znalost Java- Středně pokročilá znalost Linux- Silné komunikační
+  dovednosti - komunikace se zákazníkem, prezentace zákazníkovi- Týmový hráčCo
+  vám můžeme nabídnoutBudeš součástí úspěšné firmyWork-life balance, možnost
+  remote spolupráce, flexibilita pracovní doby, možnost práce z domova, 5 týdnů
+  dovolené..Za práci tě samozřejmě férově odměníme!Budeš spolupracovat
+  s odborníky v oblasti AI a NLP, kteří ti poskytnou potřebnou podporu.Podpoříme
+  tvůj rozvoj – profesní i osobní.Pěstujeme uvolněnou, přátelskou a neformální
+  firemní kulturu – ceníme si dobrých vztahů, nejsme anonymní korporací se
+  stovkami zaměstnanců.
+
+👤 Kontakt: Jan Bitman
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Java developer - Spring Boot a Kotlin
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Agnostix, s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Programátor Seznam Asistenta - Python, ML, LLM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Seznam.cz, a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Chcete se podílet na vývoji produktu, který mění způsob, jakým lidé přistupují
+  k informacím? Do týmu vyvíjejícího Seznam Asistenta hledáme programátora,
+  který nám pomůže vytvářet nový přístup k datům Seznamu i celého internetu.
+  Budete pracovat s moderními technologiemi, strojovým učením a velkými
+  jazykovými modely na projektu, který má ambici posouvat hranice toho, jak lidé
+  vyhledávají a využívají informace.Seznamte se s Seznam Asistentem -
+  https://asistent.seznam.czCo budete dělatPodílet se na vývoji Seznam Asistenta
+  a jeho nových funkcí.Navrhovat strukturu aplikací a komplexnějších
+  softwarových řešení.Psát a upravovat kód, a to jak samostatně, tak s využitím
+  nástrojů pro generování kódu a AI agentů.Pracovat se strojovým učením (ML)
+  a velkými jazykovými modely (LLM).Spolupracovat na návrhu technických řešení
+  a jejich následné realizaci.Podílet se na vývoji a provozu backendových služeb
+  a aplikací.V týmu využíváme širokou škálu technologií, se kterými se můžete
+  setkat: Python, Go, TypeScript, gRPC, REST (OpenAPI), Git, GitLab CI, Argo CD,
+  Linux (Debian), Docker, Kubernetes, Prometheus, Grafana, Kibana/Elasticsearch,
+  OpenTelemetry, PostgreSQL, Kafka, S3 a Redis.Co budete potřebovatDobrou
+  znalost Pythonu a zkušenosti s programováním.Schopnost navrhnout strukturu
+  aplikace nebo komplexnějšího softwarového řešení a psát kód samostatně i s
+  využitím nástrojů pro jeho generování.Zkušenosti s vývojem aplikací
+  využívajících strojové učení (ML) a velké jazykové modely (LLM).Výhodou jsou
+  zkušenosti s vývojem distribuovaných systémů pod vysokou zátěží.Výhodou je
+  znalost Go, které používáme pro některé backendy a TypeScript pro
+  frontend.Ochotu spolupracovat v týmu, zapojovat se do návrhu řešení
+  a dotahovat věci do konce.Těšit se můžete naPráci na zajímavém projektu, který
+  přináší nový způsob přístupu k informacím na internetu.Možnost podílet se na
+  vývoji produktu s využitím moderních technologií.Prostor pro vlastní nápady,
+  technická řešení a seberealizaci.Příležitost neustále se učit nové technologie
+  a postupy a rozvíjet své znalosti při práci na velkém a technologicky
+  zajímavém projektu.Přátelský tým s neformální atmosférou, smyslem pro humor
+  a chutí společně hledat nejlepší řešení.Jak probíhá výběrkoÚvodní telefonát –
+  nejprve si zavoláme, abychom sladili vzájemná očekávání a zjistili, zda by nám
+  spolupráce dávala smysl.Domácí úkol – pokud si vzájemně sedneme, pošleme vám
+  zadání k vypracování doma. Díky němu získáme základní přehled o vašich
+  zkušenostech a způsobu práce.První kolo pohovoru – společně si představíme
+  naši vizi pozice a vy nám přiblížíte své zkušenosti. Potkáme se osobně nebo
+  online.Druhé, technické kolo – čeká vás úloha, se kterou se můžete setkat při
+  vývoji Seznam Asistenta. Půjde o zadání ve stylu live codingu, které můžete
+  řešit ručně nebo s pomocí AI agenta. Nejde nám o dokonalé řešení, ale
+  především o váš způsob uvažování, přístup k problému a hledání vhodného
+  řešení.
+
+👤 Kontakt: Tomáš Baranec
+
+📞 Telefon: +421 947 912 570
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Senior Backend vývojář/ka (Python, C++) - systém Vema
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Seyfor, a. s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Senior AI Engineer for Dataclair AI Centre (m/f)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: O2 Czech Republic a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 AI Engineer for Dataclair AI Centre (m/f)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: O2 Czech Republic a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Junior Developer - Frontend & Backend (m/ž)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: O2 Czech Republic a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Junior Software Engineer (AI/Python/TS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: RESULMATIC
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Embedded Software Tester
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: HELLA AUTOTECHNIK NOVA, s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Junior AI Engineer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: RESULMATIC
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Student – Testování zařízení pro průmyslovou automatizaci s Pythonem (m/ž/n)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Siemens, s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Python Engineer*ka (AWS + AI)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Raiffeisenbank a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Python Backend Developer | Platforma pro řízení a monitoring energetických systémů
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Manpower IT
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Python Developer – Embedded (Edge Control Devices)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Manpower IT
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Seniorní vývojář/ka s vedením týmu
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Air Bank a.s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Senior Data Engineer
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: R4U s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 AI & RPA Developer (Python, Blue Prism)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Atlas Copco Services s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Senior Data Engineer with Python
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: R4U s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Specialista SW podpory BIM projektů
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: ENERGOPROJEKT PRAHA s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 APLIKAČNÍ SW INŽENÝR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: PBS Velká Bíteš
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Senior Data Scientist
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: R4U s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 JUNIOR APPLICATION DEVELOPER – WORKING STUDENT (m/ž)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: KNORR-BREMSE Systémy pro užitková vozidla ČR, s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Solution Architect
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: NN
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Inženýr testování (M/Ž)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Foxconn Czech Republic
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Python vývojář
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Elektroenergetické datové centrum, a. s.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Stavíme centrální datový systém pro trh s elektřinou.Co u nás budete
+  dělat?Budete vyvíjet nový centrální datový systém pro český trh s elektřinou,
+  který vzniká od základu.Podle svých zkušeností se zaměříte na data a výpočty,
+  nebo na portálovou část systému.V datové části budete pracovat s časovými
+  řadami měřených dat, výpočetními moduly a rozhraními pro komunikaci
+  s účastníky trhu.V portálové části budete řešit registraci subjektů, smlouvy,
+  ověřování identity přes BankID a systém přístupových oprávnění.Pracovat budete
+  především sPythonem,FastAPIaSQL, dále sREST/SOAP APIa podle potřeby také
+  s technologiemiApache IcebergaSpark.Zapojíte se do technologických rozhodnutí
+  a budete mít možnost ovlivnit výslednou podobu řešení.Jaké znalosti
+  a dovednosti byste měli mít?Praktickou zkušenost s vývojem v Pythonu
+  v produkčním prostředí (orientačně 3+ roky, důležitější jsou ale vaše skutečné
+  znalosti).Zkušenost s databázemi a SQL.Zkušenost s většími objemy dat nebo
+  časovými řadami výhodou.Ochotu psát testy, pracovat s code review a učit se
+  nové technologie.Angličtinu na úrovni technické dokumentace.Pragmatický
+  přístup k využívání AI nástrojů při vývoji.Co vám můžeme nabídnout?Možnost
+  práce na dálku (Home Office) až3 dny v týdnu.Pružnou pracovní dobu.Součástí
+  odměny jevariabilní složka mzdy.25 dnůdovolené a k tomu3 dnyzdravotního
+  volna.Benefitní programBenefit plus.Měsíční příspěvek napenzijní
+  připojištění.Stravenkový paušál.Místo výkonu práce:Praha - LibeňNástup:
+  Dohodou.
+
+👤 Kontakt: Bára Bílková
+
+📞 Telefon: Telefon nenalezen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 Python vývojář/ka automatizovaných testů pro cyber-security řešení (m/ž/n)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🏢 Společnost: Siemens Mobility, s.r.o.
+
+📍 Lokalita: Lokalita nenalezena
+
+📋 Detail pozice:
+
+    Detail pozice nenalezen
+
+👤 Kontakt: Kontaktní osoba nenalezena
+
+📞 Telefon: Telefon nenalezen
+
